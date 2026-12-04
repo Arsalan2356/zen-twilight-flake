@@ -1,11 +1,11 @@
 {
-  "version": "20261203",
+  "version": "20261204",
   "x86_64-linux": {
     "url": "https://github.com/zen-browser/desktop/releases/download/twilight-1/zen.linux-x86_64.tar.xz",
-    "hash": "sha256-bWvQAvc6Nf6s/FLb17y5UQ4av4urf9x9PRXXq/AxoXs="
+    "hash": "sha256-JBXmbcMzM4pdnCigAvQnKAGJFqTm1AR9rUJP1i54Esg="
   },
   "aarch64-linux": {
     "url": "https://github.com/zen-browser/desktop/releases/download/twilight-1/zen.linux-aarch64.tar.xz",
-    "hash": "sha256-VhQH/2/8wa2YRQ0yu7baGN2FLDg2bpv3oc9mJMzsJks="
+    "hash": "sha256-xzj332QTe/55s/AZgS6D7DUcykqbF5de30Oi3RAf8Bw="
   }
 }
